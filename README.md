@@ -5,7 +5,6 @@
 
 ## Machine Learning | Data Science | Data Analytics
 
----
 
 ### ✏️ Обо мне
 
